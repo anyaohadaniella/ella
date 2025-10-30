@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: palevioletred;
+    height: 100px;
+    margin: 0;
+    align-items: center;
+}
+    
+.product-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-description {
+    font-size: 100px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.buy-now{
+    background-color: rgb(232, 87, 87);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.price {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.buy-now:hover {
+    background-color: grey;
+}
+
+.product-name {
+    font-size: x-large;
+    margin: 15px;
+}
+
+.card {
+    background-color: pink;
+    overflow: hidden;
+    padding: 20px;
+}
